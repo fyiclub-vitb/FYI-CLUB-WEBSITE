@@ -15,7 +15,7 @@ export const BrandPoster: React.FC = () => {
 
         <div className="flex flex-col items-center justify-center relative select-none">
           <h2 className="font-headline text-[clamp(2rem,10.5vw,9.375rem)] leading-[0.85] font-black uppercase tracking-tighter text-primary hover:text-brand-orange transition-colors duration-300 cursor-default">
-            CREATE.
+            IDEAS.
           </h2>
 
           {/* Overlapping sticker pill with spring hover */}
@@ -26,7 +26,7 @@ export const BrandPoster: React.FC = () => {
           </div>
 
           <h2 className="font-headline text-[clamp(2rem,10.5vw,9.375rem)] leading-[0.85] font-black uppercase tracking-tighter text-primary hover:text-brand-cyan transition-colors duration-300 cursor-default">
-            COLLABORATE.
+            INNOVATION.
           </h2>
 
           <div className="relative z-10 -my-2 sm:-my-4 sticker-spring">
@@ -36,16 +36,16 @@ export const BrandPoster: React.FC = () => {
           </div>
 
           <h2 className="font-headline text-[clamp(2rem,10.5vw,9.375rem)] leading-[0.85] font-black uppercase tracking-tighter text-primary hover:text-brand-yellow transition-colors duration-300 cursor-default">
-            INVENT.
+            IMPACT.
           </h2>
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-8 font-mono text-xs sm:text-sm uppercase font-bold text-primary">
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">SYSTEMS CRAFT</span>
+          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">EMPOWERING VISIONARIES</span>
           <span>•</span>
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">HARDWARE MASTERY</span>
+          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">IGNITING INNOVATION</span>
           <span>•</span>
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">RADICAL EDITORIAL TASTE</span>
+          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">SHAPING THE FUTURE</span>
         </div>
       </div>
     </section>

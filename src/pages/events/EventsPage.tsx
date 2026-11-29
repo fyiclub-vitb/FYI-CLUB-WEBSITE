@@ -20,14 +20,14 @@ export const EventsPage: React.FC = () => {
       <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-14 border-b-2 border-primary">
         <div className="mb-8 pb-3 border-b-2 border-primary">
           <span className="font-mono text-xs text-brand-orange font-bold uppercase tracking-widest block mb-1">
-            UPCOMING RUNS {CURRENT_YEAR}
+            KEY EVENTS &amp; ADVITYA SHOWCASES
           </span>
           <h2 className="font-headline text-3xl sm:text-4xl font-black uppercase text-primary">
-            CLAIM A PERFORATED PASS
+            FLAGSHIP INITIATIVES &amp; SESSIONS
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {EVENTS.map((event) => (
             <div
               key={event.id}

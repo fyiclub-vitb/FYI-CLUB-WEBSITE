@@ -19,6 +19,29 @@ export const AboutPage: React.FC = () => {
       <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-8 flex flex-col gap-6 font-body text-lg leading-relaxed text-primary">
+            {/* Official Guild Identity & Motto Card */}
+            <div className="bg-brand-yellow/30 border-2 border-primary brutal-shadow p-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3 border-b-2 border-primary pb-2">
+                <span className="font-mono text-xs font-black uppercase text-brand-orange">
+                  // OFFICIAL GUILD IDENTITY
+                </span>
+                <span className="font-mono text-xs font-black px-2 py-0.5 bg-primary text-white">
+                  {CLUB_META.motto}
+                </span>
+              </div>
+              <h3 className="font-headline text-xl sm:text-2xl font-black uppercase text-primary mb-2">
+                {CLUB_META.tagline}
+              </h3>
+              <p className="font-body text-sm sm:text-base text-primary font-medium leading-relaxed mb-4">
+                {CLUB_META.orgSummary}
+              </p>
+              <div className="flex flex-wrap items-center gap-2 font-mono text-xs font-bold text-primary">
+                <span className="bg-white px-2.5 py-1 border border-primary">🛠️ Hands-on Projects</span>
+                <span className="bg-white px-2.5 py-1 border border-primary">⚡ Hackathons &amp; Sprints</span>
+                <span className="bg-white px-2.5 py-1 border border-primary">💡 Knowledge-Sharing Sessions</span>
+              </div>
+            </div>
+
             <h2 className="font-headline text-3xl sm:text-4xl font-black uppercase tracking-tight text-primary">
               THE MANIFESTO: CODE THAT RUNS &gt; PITCH DECKS
             </h2>

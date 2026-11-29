@@ -1,37 +1,47 @@
 import type { EventItem } from '../types';
 
-// EVENTS & GATHERINGS (RESTORED PREVIEW DATA - CLEARLY MARKED AS DUMMY)
+// AUTHENTIC CLUB EVENTS & GATHERINGS
 // ============================================================================
 export const EVENTS: EventItem[] = [
   {
-    id: "hack-night",
-    tag: "DUMMY SHIPATHON",
+    id: "chakravyuh-vinash-protocol",
+    tag: "FLAGSHIP EVENT • ADVITYA 2026",
     tagBg: "bg-brand-orange text-white",
-    date: "PREVIEW",
+    date: "26 FEB 2026",
     dateBg: "bg-brand-yellow text-primary",
-    title: "HACK_NIGHT 0x07 • 36-HR SPRINT [DUMMY]",
-    description: "[DUMMY PREVIEW] Zero PowerPoint presentations allowed. Turn up with a clean repo and an idea that borders on impractical. Pizza, chai, and GPU compute provided.",
-    location: "LOC: Central Block [SAMPLE]"
+    title: "CHAKRAVYUH: VINASH PROTOCOL",
+    description: "Interactive spy-thriller investigation game where participants investigated clues across 6 cities with 1.5 hours to identify the city, location, date, and time of a fictional planned attack.",
+    location: "LOC: Campus Lab / Arena • AdVITya 2026"
   },
   {
-    id: "webgl-shaders",
-    tag: "DUMMY MASTERCLASS",
+    id: "club-house-carnival",
+    tag: "CAMPUS CARNIVAL • ADVITYA 2026",
     tagBg: "bg-brand-cyan text-primary",
-    date: "PREVIEW",
+    date: "26 FEB 2026",
     dateBg: "bg-white text-primary",
-    title: "WEBGL & SHADER CRAFT • 101 [DUMMY]",
-    description: "[DUMMY PREVIEW] Demystifying GLSL fragment math, raymarching volumetric noise, and writing fluid Canvas 2D/3D simulations with zero framework bloat.",
-    location: "LOC: Lab 02 [SAMPLE]"
+    title: "CLUB HOUSE CARNIVAL",
+    description: "Organized alongside Chakravyuh during AdVITya 2026, featuring interactive campus challenges, collaborative games, and engaging tech activities.",
+    location: "LOC: VIT Bhopal Campus Grounds"
   },
   {
-    id: "rover-run",
-    tag: "DUMMY FIELD RUN",
+    id: "alumni-spotlight-ai",
+    tag: "ALUMNI SPOTLIGHT • WEBINAR",
     tagBg: "bg-primary text-brand-yellow",
-    date: "PREVIEW",
+    date: "21 DEC 2025",
     dateBg: "bg-brand-yellow text-primary",
-    title: "ROVER FIELD RUN • SEHORE [DUMMY]",
-    description: "[DUMMY PREVIEW] Taking Pulsebotics rover out of the lab and into rough agricultural topography. Testing LoRa mesh packets and obstacle avoidance in live terrain.",
-    location: "LOC: Sehore Testbed [SAMPLE]"
+    title: "NAVIGATING THE AI LANDSCAPE",
+    description: "Knowledge-sharing session with Hemal Shingloo (VIT Bhopal 2021 batch alumnus, AI Developer). Covered career growth, projects, hackathons, research, industry expectations, live Q&A, and e-certificates.",
+    location: "LOC: Online Virtual Session"
+  },
+  {
+    id: "down-to-a-science",
+    tag: "COMPETITION • ADVITYA 2023",
+    tagBg: "bg-brand-orange text-white",
+    date: "ADVITYA 2023",
+    dateBg: "bg-brand-cyan text-primary",
+    title: "DOWN TO A SCIENCE",
+    description: "High-energy offline competition organized during AdVITya 2023 for teams of 3–5 participants, testing fast-paced problem solving and scientific reasoning.",
+    location: "LOC: VIT Bhopal Offline Arena"
   }
 ];
 

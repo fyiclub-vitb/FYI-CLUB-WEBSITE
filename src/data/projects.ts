@@ -10,16 +10,16 @@ export const PROJECTS: Project[] = [
   {
     id: "chakravyuh",
     number: "001",
-    title: "Chakravyuh",
-    tags: ["Game", "Web", "Multiplayer", "Puzzle"],
-    description: "A multiplayer espionage puzzle game that combines strategy, deduction, and teamwork. Players collaborate to solve complex challenges, decode encrypted messages, and outwit opponents in a race against time.",
+    title: "Chakravyuh: Vinash Protocol",
+    tags: ["Game", "Unity", "WebGL", "MERN Stack", "AdVITya 2026"],
+    description: "An interactive spy-thriller investigation game developed for AdVITya 2026. Participants investigated clues across 6 cities with 1.5 hours to identify the city, location, date, and time of a fictional planned attack.",
     specs: [
       { label: "Status", value: "Completed", highlight: true },
-      { label: "Tech Stack", value: "Web / Node" },
-      { label: "Type", value: "Multiplayer" },
+      { label: "Tech Stack", value: "MERN / Unity / WebGL" },
+      { label: "Event", value: "AdVITya 2026" },
     ],
     image: chakravyuhImg,
-    version: "v1.4 • Web",
+    version: "v1.4 • AdVITya 2026",
     repoUrl: "https://github.com/fyiclub-vitb/Chakravyuh",
     demoUrl: "https://github.com/fyiclub-vitb/Chakravyuh"
   },

@@ -98,6 +98,15 @@ export const JoinPage: React.FC = () => {
                   </h2>
                 </div>
 
+                <div className="mb-6 p-4 bg-brand-yellow/40 border-2 border-primary brutal-shadow-sm">
+                  <span className="font-mono text-[10px] text-brand-orange font-black uppercase tracking-widest block mb-1">
+                    // BE A YOUNG INNOVATOR
+                  </span>
+                  <p className="font-body text-xs sm:text-sm font-bold text-primary leading-relaxed">
+                    Have an idea? Want to create something meaningful? Find your place in FYI. We evaluate candidates on raw curiosity, practical prototypes, and a drive to build what matters.
+                  </p>
+                </div>
+
                 {errorMsg && (
                   <div className="mb-6 p-4 bg-red-100 border-2 border-red-600 text-red-900 font-mono text-xs font-bold">
                     ⚠️ {errorMsg}

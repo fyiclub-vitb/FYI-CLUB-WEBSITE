@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { PageHeader } from '../../components/common/PageHeader';
 import { formatInstagramHandle, getInstagramUrl, mapPublishedTeamMember, sortTeamMembers, TEAM_MEMBERS } from '../../data/team';
+import { CLUB_META } from '../../data/clubData';
 import { Link } from 'react-router-dom';
 import { KineticMarqueeRibbon, TextScramble } from '../../components/animations';
 import { collection, getDocs, query, where } from 'firebase/firestore';
@@ -198,6 +199,75 @@ export const TeamPage: React.FC = () => {
               No approved team profiles yet.
             </p>
           )}
+        </div>
+      </section>
+
+      {/* Faculty Coordinators & Mentorship Section */}
+      <section className="w-full bg-[#FAF8F5] py-16 border-b-2 border-primary">
+        <div className="max-w-7xl mx-auto px-4 md:px-8">
+          <div className="mb-10 pb-4 border-b-2 border-primary flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <span className="font-mono text-xs text-brand-orange font-bold uppercase tracking-widest block mb-1">
+                // ACADEMIC ADVISORY &amp; MENTORSHIP
+              </span>
+              <h2 className="font-headline text-3xl sm:text-5xl font-black uppercase text-primary tracking-tight">
+                FACULTY COORDINATORS
+              </h2>
+            </div>
+            <p className="font-mono text-xs sm:text-sm font-bold text-primary max-w-sm">
+              Providing guidance, fostering student innovation, and supporting hands-on research and technical initiatives at VIT Bhopal University.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {CLUB_META.facultyCoordinators.map((coordinator) => (
+              <div
+                key={coordinator.name}
+                className="bg-white border-2 border-primary brutal-shadow p-6 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative"
+              >
+                {/* Tactical Corner Crosshairs */}
+                <div className="absolute top-2 right-2 font-mono text-[9px] text-primary/30 group-hover:text-primary transition-colors select-none">+</div>
+                <div className="absolute top-2 left-2 font-mono text-[9px] text-primary/30 group-hover:text-primary transition-colors select-none">+</div>
+
+                {/* Avatar Box with Monogram Placeholder */}
+                <div
+                  className={`w-full aspect-[4/3] ${coordinator.avatarBg} border-2 border-primary rounded-sm mb-4 flex items-center justify-center relative overflow-hidden group-hover:scale-[1.01] transition-transform`}
+                >
+                  <div className="flex flex-col items-center justify-center">
+                    <span className={`font-headline text-5xl font-black ${coordinator.textColor}`}>
+                      {coordinator.initials}
+                    </span>
+                    <span className="font-mono text-[10px] font-bold text-primary/70 mt-1 uppercase tracking-wider">
+                      FACULTY ADVISOR
+                    </span>
+                  </div>
+
+                  {/* Role Pill */}
+                  <div
+                    className={`absolute bottom-2 left-2 ${coordinator.roleBg} font-mono text-[10px] font-black px-2.5 py-0.5 border border-primary brutal-shadow-sm uppercase tracking-wider`}
+                  >
+                    {coordinator.role}
+                  </div>
+                </div>
+
+                <div className="font-mono text-[10px] text-brand-muted font-bold uppercase tracking-wider mb-1">
+                  {coordinator.department}
+                </div>
+
+                <h3 className="font-headline text-2xl font-black uppercase text-primary group-hover:text-brand-orange transition-colors">
+                  {coordinator.name}
+                </h3>
+
+                <span className="font-mono text-xs font-bold text-brand-orange uppercase mb-3">
+                  {coordinator.designation}
+                </span>
+
+                <p className="bg-[#F6F3EB] border border-primary p-3 font-body text-xs text-primary leading-relaxed font-medium mt-auto">
+                  {coordinator.bio}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

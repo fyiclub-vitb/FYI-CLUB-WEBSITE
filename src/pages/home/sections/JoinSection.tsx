@@ -19,11 +19,11 @@ export const JoinSection: React.FC<JoinSectionProps> = ({ onOpenJoin }) => {
           </div>
 
           <h2 className="font-headline text-4xl sm:text-6xl md:text-7xl font-black uppercase leading-[0.9] text-white tracking-tighter mb-4">
-            WANT TO BUILD REAL THINGS WITH US?
+            BE A YOUNG INNOVATOR
           </h2>
 
           <p className="font-body text-base sm:text-xl text-primary font-bold mb-8 leading-relaxed max-w-2xl bg-white/90 p-4 border-2 border-primary brutal-shadow-sm">
-            Drop your GitHub, your project sketches, or your weird experiments. No memorized coding trivia. We want builders who genuinely give a damn.
+            Have an idea? Want to create something meaningful? Find your place in FYI. Drop your GitHub, your project sketches, or your weird experiments. No memorized coding trivia. We want builders who genuinely give a damn.
           </p>
 
           <div className="flex flex-wrap items-center gap-4">
