@@ -24,7 +24,7 @@ export const Navbar: React.FC = () => {
           <div className="relative w-14 h-14 sm:w-16 sm:h-16 bg-white border-2 border-primary brutal-shadow-sm rounded-lg flex items-center justify-center p-1.5 group-hover:-rotate-2 transition-transform duration-200 overflow-hidden flex-shrink-0">
             <img
               src={logoUrl}
-              alt="FYI Logo"
+              alt="FYI Club VIT Bhopal Logo - Fraternity of Young Innovators"
               className="w-full h-full object-contain"
             />
           </div>
@@ -38,7 +38,7 @@ export const Navbar: React.FC = () => {
               </span>
             </div>
             <span className="hidden sm:block font-mono text-[9px] text-brand-muted tracking-wider uppercase mt-0.5">
-              student innovation guild
+              Fraternity of Young Innovators · VIT Bhopal
             </span>
           </div>
         </Link>

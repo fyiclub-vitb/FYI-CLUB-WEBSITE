@@ -99,7 +99,7 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
               <span className="hidden sm:block font-mono text-[9px] text-brand-muted tracking-wider uppercase mt-0.5">
-                student innovation guild
+                Fraternity of Young Innovators · VIT Bhopal University
               </span>
             </div>
           </div>

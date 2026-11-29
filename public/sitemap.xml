@@ -1,10 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fyiclubvitbpl.web.app/</loc><priority>1.0</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/about</loc><priority>0.7</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/projects</loc><priority>0.8</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/events</loc><priority>0.8</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/team</loc><priority>0.6</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/gallery</loc><priority>0.6</priority></url>
-  <url><loc>https://fyiclubvitbpl.web.app/join</loc><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>FYI Club VIT Bhopal - Official Logo</image:title>
+      <image:caption>Fraternity of Young Innovators, the official student technology and innovation club at VIT Bhopal University</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/about</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>About FYI Club VIT Bhopal</image:title>
+      <image:caption>Origin story, manifesto, and principles of the Fraternity of Young Innovators at VIT Bhopal</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/projects</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>Student Projects - FYI Club VIT Bhopal</image:title>
+      <image:caption>Open source software, multiplayer games, and campus automation builds shipped by FYI Club students at VIT Bhopal</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/events</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>Events &amp; Hackathons - FYI Club VIT Bhopal</image:title>
+      <image:caption>Campus hackathons, shader workshops, and technical shipathons at VIT Bhopal University</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/team</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>Core Team &amp; Squads - FYI Club VIT Bhopal</image:title>
+      <image:caption>Executive council and 6 core student squads leading FYI Club at VIT Bhopal University</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/gallery</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>Gallery &amp; Lab Logs - FYI Club VIT Bhopal</image:title>
+      <image:caption>Photographs and raw dispatches from FYI Club workshops and events at VIT Bhopal University</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://fyiclubvitbpl.web.app/join</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://fyiclubvitbpl.web.app/fyi-logo.png</image:loc>
+      <image:title>Join FYI Club - VIT Bhopal Admissions</image:title>
+      <image:caption>Apply to join the Fraternity of Young Innovators student technology club at VIT Bhopal University</image:caption>
+    </image:image>
+  </url>
 </urlset>

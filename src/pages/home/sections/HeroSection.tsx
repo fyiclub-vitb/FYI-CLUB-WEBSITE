@@ -83,7 +83,7 @@ export const HeroSection: React.FC = () => {
       <div className="max-w-5xl mb-6 relative">
         <h1 className="font-headline text-[48px] sm:text-[76px] md:text-[96px] lg:text-[112px] font-black uppercase leading-[0.88] tracking-tighter text-primary">
           <span className="block font-mono text-sm sm:text-base leading-normal tracking-[0.16em] text-brand-orange mb-3">
-            FYI CLUB · VIT BHOPAL
+            FYI CLUB · VIT BHOPAL | FRATERNITY OF YOUNG INNOVATORS
           </span>
           <TextScramble text="IDEAS" as="span" className="kinetic-word" triggerOnHover={true} />{' '}
           <TextScramble text="DON'T" as="span" className="kinetic-word" triggerOnHover={true} />{' '}

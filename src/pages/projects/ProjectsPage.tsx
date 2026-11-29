@@ -21,10 +21,10 @@ export const ProjectsPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag="02 • SHIPPED WEB &amp; SOFTWARE BUILDS"
+        tag="02 • SHIPPED WEB &amp; SOFTWARE BUILDS • FYI CLUB VIT BHOPAL"
         badge="OPEN SOURCE BY DEFAULT"
         title="WHAT WE HAVE BUILT"
-        subtitle="Multiplayer puzzle games, collaborative workspaces, smart event scheduling, campus attendance automation, and our official club platform — built and shipped by FYI Club."
+        subtitle="Multiplayer puzzle games, collaborative workspaces, smart event scheduling, campus attendance automation, and our official club platform — built and shipped by students at FYI Club, VIT Bhopal University."
       />
 
       <KineticMarqueeRibbon

@@ -12,11 +12,11 @@ export const ManifestoSection: React.FC = () => {
             HOW WE STARTED • 01
           </span>
           <h2 className="font-headline text-3xl sm:text-5xl font-black uppercase tracking-tight text-primary">
-            ABOUT FYI
+            ABOUT FYI CLUB · VIT BHOPAL
           </h2>
         </div>
         <p className="font-mono text-xs sm:text-sm font-bold text-primary max-w-md bg-brand-yellow p-2 border-2 border-primary brutal-shadow-sm">
-          Four tired students, a box of STM32 chips, and one shared itch to make real things.
+          Four tired students, a box of STM32 chips, and one shared itch to make real things at VIT Bhopal University.
         </p>
       </div>
 

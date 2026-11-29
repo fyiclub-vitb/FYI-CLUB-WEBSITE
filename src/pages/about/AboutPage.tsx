@@ -9,10 +9,10 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag="01 • ORIGIN &amp; MANIFESTO"
+        tag="01 • ORIGIN &amp; MANIFESTO • FYI CLUB VIT BHOPAL"
         badge="100% STUDENT PRODUCED"
         title="WE REFUSED TO WAIT FOR PERMISSION."
-        subtitle="The unfiltered backstory of how four sleep-deprived students turned hostel chai debates into VIT Bhopal's most tactile innovation guild."
+        subtitle="The unfiltered backstory of how four sleep-deprived students turned hostel chai debates into the Fraternity of Young Innovators (FYI), VIT Bhopal University's premier innovation guild."
       />
 
       {/* Main Broadside Narrative */}

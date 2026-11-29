@@ -40,10 +40,10 @@ export const JoinPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag={`06 • ${CURRENT_COHORT} ADMISSIONS`}
+        tag={`06 • ${CURRENT_COHORT} ADMISSIONS • FYI CLUB VIT BHOPAL`}
         badge="ROLLING SUBMISSIONS"
         title="APPLY TO JOIN THE GUILD"
-        subtitle="No memorized syntax trivia. Tell us what you build, break, or solder late into the night."
+        subtitle="No memorized syntax trivia. Tell us what you build, break, or solder late into the night. Join the Fraternity of Young Innovators at VIT Bhopal University."
       />
 
       <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">

@@ -62,10 +62,10 @@ export const GalleryPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag="05 • CLUB ARCHIVE"
+        tag="05 • CLUB ARCHIVE • FYI CLUB VIT BHOPAL"
         badge="UNEDITED DISPATCHES"
         title="THE 2 AM LAB LOGS"
-        subtitle="Raw visual evidence of what happens when students skip PowerPoint pitches and build directly on the workbench."
+        subtitle="Raw visual evidence of what happens when FYI Club students at VIT Bhopal skip PowerPoint pitches and build directly on the workbench."
       />
 
       <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">

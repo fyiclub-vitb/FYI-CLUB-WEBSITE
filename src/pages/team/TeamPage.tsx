@@ -59,10 +59,10 @@ export const TeamPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag="04 • ARCHITECTS &amp; INSTIGATORS"
+        tag="04 • ARCHITECTS &amp; INSTIGATORS • FYI CLUB VIT BHOPAL"
         badge="100% STUDENT DRIVEN"
         title="OUR SQUADS &amp; LEADERSHIP"
-        subtitle="Meet the Executive Council and 6 core functional teams leading software, hardware, creative craft, and campus operations."
+        subtitle="Meet the Executive Council and 6 core functional teams leading software, hardware, creative craft, and campus operations at FYI Club, VIT Bhopal University."
       />
 
       <KineticMarqueeRibbon

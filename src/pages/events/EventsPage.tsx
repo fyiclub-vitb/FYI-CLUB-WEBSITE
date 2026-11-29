@@ -10,10 +10,10 @@ export const EventsPage: React.FC = () => {
   return (
     <div className="w-full">
       <PageHeader
-        tag="03 • SESSIONS & HACKATHONS"
+        tag="03 • SESSIONS &amp; HACKATHONS • FYI CLUB VIT BHOPAL"
         badge="STUDENTS ONLY"
-        title="GATHERINGS, SHIPATHONS & DEPLOYS"
-        subtitle="Claim your pass to our 36-hour sprint runs, bare-metal shader masterclasses, and rural field deployments."
+        title="GATHERINGS, SHIPATHONS &amp; DEPLOYS"
+        subtitle="Claim your pass to FYI Club's 36-hour sprint runs, bare-metal shader masterclasses, and tech hackathons at VIT Bhopal University."
       />
 
       {/* Upcoming Passes */}

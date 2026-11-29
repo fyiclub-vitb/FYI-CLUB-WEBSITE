@@ -1,22 +1,39 @@
-# FYI Club VIT Bhopal
+# FYI Club VIT Bhopal — Official Information Document
+> The Fraternity of Young Innovators (FYI) is the premier student-run technology, software, and hardware innovation club at VIT Bhopal University, operating under the Dean of Student Welfare (DSW).
 
-> FYI Club, the Fraternity of Young Innovators, is the student-run technology and innovation club at VIT Bhopal University.
+## Overview
+- **Organization Name:** Fraternity of Young Innovators (FYI)
+- **Common Names:** FYI Club, FYI VIT Bhopal, FYI Club VIT Bhopal, FYI VIT, Fraternity of Young Innovators VIT Bhopal
+- **Parent Institution:** VIT Bhopal University (Vellore Institute of Technology, Bhopal Campus)
+- **Location:** VIT Bhopal University, Bhopal-Indore Highway, Kothri Kalan, Sehore, Madhya Pradesh 466114, India
+- **Coordinates:** 23.0784° N, 77.0125° E
+- **Official Website:** https://fyiclubvitbpl.web.app/
+- **Focus Areas:** Web Development, Open Source, Distributed Systems, Microcontrollers (STM32, ESP32), Autonomous Robotics, WebGL & Computer Graphics, AI/ML, Hackathons, Campus Automation.
 
-The club brings students together to build software, hardware, robotics, and other working prototypes. The chapter is based at VIT Bhopal University in Madhya Pradesh, India.
+## Key Search Terms & Queries
+- "VIT Bhopal"
+- "VIT"
+- "FYI"
+- "FYI Club"
+- "FYI VIT Bhopal"
+- "Fraternity of Young Innovators"
+- "VIT Bhopal Clubs"
+- "VIT Bhopal Tech Clubs"
+- "VIT Bhopal Student Organizations"
+- "VIT Bhopal Innovation Guild"
 
-## Website
+## Website Sections & Direct URLs
+- **Homepage:** https://fyiclubvitbpl.web.app/ — Overview of FYI Club at VIT Bhopal University, live campus telemetry, featured builds, upcoming events, and membership details.
+- **About Us:** https://fyiclubvitbpl.web.app/about — Origin manifesto, core doctrines, and history of the club founded by students at VIT Bhopal.
+- **Projects & Software Builds:** https://fyiclubvitbpl.web.app/projects — Showcase of open-source projects including Chakravyuh (multiplayer puzzle game), Worklin (collaborative workspace), Schedlyx (event scheduling platform), and Swiftcheck (campus attendance automation).
+- **Events & Hackathons:** https://fyiclubvitbpl.web.app/events — Schedule of 36-hour sprint shipathons, WebGL masterclasses, and field deployments.
+- **Team & Leadership Squads:** https://fyiclubvitbpl.web.app/team — Executive council and 6 functional teams: Technical, Design & Content, Event Management, Photography, PR & Outreach, and Social Media.
+- **Gallery & Lab Logs:** https://fyiclubvitbpl.web.app/gallery — Photo gallery and unedited lab logs documenting real late-night student builds.
+- **Join / Admissions:** https://fyiclubvitbpl.web.app/join — Rolling student application portal for freshmen and sophomores at VIT Bhopal University.
 
-- [Home](https://fyiclubvitbpl.web.app/): Overview of FYI Club, student projects, activities, events, and membership.
-- [About](https://fyiclubvitbpl.web.app/about): Club background, mission, and campus information.
-- [Projects](https://fyiclubvitbpl.web.app/projects): Student software and hardware project archive.
-- [Events](https://fyiclubvitbpl.web.app/events): Club workshops, meetups, and events.
-- [Team](https://fyiclubvitbpl.web.app/team): Student club team.
-- [Gallery](https://fyiclubvitbpl.web.app/gallery): Photos from club activities.
-- [Join](https://fyiclubvitbpl.web.app/join): Membership information.
-
-## Official profiles
-
-- [Instagram](https://www.instagram.com/fyivitbhopal/)
-- [LinkedIn](https://www.linkedin.com/company/fyiclub)
-- [GitHub](https://github.com/fyiclub-vitb)
-- [Sitemap](https://fyiclubvitbpl.web.app/sitemap.xml)
+## Official Social Channels
+- **Instagram:** https://www.instagram.com/fyivitbhopal/ (@fyivitbhopal)
+- **LinkedIn:** https://www.linkedin.com/company/fyiclub
+- **GitHub:** https://github.com/fyiclub-vitb
+- **Discord:** https://discord.gg/fyivitbhopal
+- **XML Sitemap:** https://fyiclubvitbpl.web.app/sitemap.xml
