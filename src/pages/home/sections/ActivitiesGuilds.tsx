@@ -4,7 +4,7 @@ import { ACTIVITIES } from '../../../data/clubData';
 // Render the activity sprint cards from the shared club data.
 export const ActivitiesGuilds: React.FC = () => {
   return (
-    <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-20 border-b-2 border-primary reveal-on-scroll" id="activities">
+    <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-20 border-b-2 border-primary reveal-on-scroll overflow-visible" id="activities">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-4 border-b-2 border-primary gap-4">
         <div>
@@ -21,7 +21,7 @@ export const ActivitiesGuilds: React.FC = () => {
       </div>
 
       {/* 4 Sprint Grid with 3D Tilt */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 overflow-visible pb-2 pr-2">
         {ACTIVITIES.map((sprint, idx) => {
           const isYellow = idx === 3;
           return (
@@ -46,7 +46,7 @@ export const ActivitiesGuilds: React.FC = () => {
                   </span>
                 </div>
                 <h3
-                  className={`font-headline text-2xl font-black uppercase mb-2 text-primary ${
+                  className={`font-headline text-xl font-black uppercase mb-2 text-primary ${
                     idx === 0
                       ? 'group-hover:text-brand-orange'
                       : idx === 1
