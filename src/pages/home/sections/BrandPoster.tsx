@@ -40,12 +40,12 @@ export const BrandPoster: React.FC = () => {
           </h2>
         </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-8 font-mono text-xs sm:text-sm uppercase font-bold text-primary">
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">EMPOWERING VISIONARIES</span>
-          <span>•</span>
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">IGNITING INNOVATION</span>
-          <span>•</span>
-          <span className="bg-white px-2 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">SHAPING THE FUTURE</span>
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-6 pt-6 sm:pt-8 font-mono text-xs sm:text-sm uppercase font-bold text-primary">
+          <span className="bg-white px-2.5 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">EMPOWERING VISIONARIES</span>
+          <span className="hidden sm:inline">•</span>
+          <span className="bg-white px-2.5 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">IGNITING INNOVATION</span>
+          <span className="hidden sm:inline">•</span>
+          <span className="bg-white px-2.5 py-1 border border-primary brutal-shadow-sm hover:-translate-y-0.5 transition-transform">SHAPING THE FUTURE</span>
         </div>
       </div>
     </section>

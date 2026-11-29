@@ -51,13 +51,13 @@ export const ProjectsPage: React.FC = () => {
         </div>
 
         {/* Dynamic Category Filter Navigation */}
-        <div className="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b-2 border-primary">
+        <div className="flex items-center gap-2 mb-8 pb-3 border-b-2 border-primary overflow-x-auto no-scrollbar flex-nowrap sm:flex-wrap">
           {(['ALL', 'WEB APPS', 'OPEN SOURCE', 'GAMES', 'AUTOMATION'] as const).map((tab) => (
             <button
               key={tab}
               type="button"
               onClick={() => setFilter(tab)}
-              className={`font-mono text-xs font-black uppercase px-4 py-2 border-2 border-primary transition-all ${
+              className={`font-mono text-xs font-black uppercase px-4 py-2 border-2 border-primary transition-all shrink-0 ${
                 filter === tab
                   ? 'bg-brand-orange text-white brutal-shadow-sm -translate-y-0.5'
                   : 'bg-white text-primary hover:bg-brand-yellow'
@@ -69,7 +69,7 @@ export const ProjectsPage: React.FC = () => {
         </div>
 
         {/* Project Grid */}
-        <div className="flex flex-col gap-12">
+        <div className="flex flex-col gap-8 sm:gap-12">
           {filteredProjects.map((proj) => {
             const exploreUrl = proj.demoUrl || proj.repoUrl;
             return (
@@ -84,11 +84,11 @@ export const ProjectsPage: React.FC = () => {
                 if (clickedControl || !exploreUrl) return;
                 window.open(exploreUrl, '_blank', 'noopener,noreferrer');
               }}
-              className={`bg-white border-2 border-primary brutal-shadow-lg p-6 sm:p-10 hover:-translate-y-1 transition-all duration-300 relative group ${
+              className={`bg-white border-2 border-primary brutal-shadow sm:brutal-shadow-lg p-4 sm:p-8 md:p-10 hover:-translate-y-1 transition-all duration-300 relative group ${
                 exploreUrl ? 'cursor-pointer' : ''
               }`}
             >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
                 <div className="lg:col-span-6 flex flex-col">
                   <div className="flex flex-wrap items-center gap-2 mb-3">
                     <span className="bg-brand-yellow text-primary border border-primary font-mono text-[10px] font-black px-2 py-0.5 uppercase rounded-sm">
@@ -113,15 +113,15 @@ export const ProjectsPage: React.FC = () => {
                   <span className="font-mono text-xs text-brand-orange font-bold uppercase tracking-wider mb-1">
                     // CASE STUDY {proj.number}
                   </span>
-                  <h2 className="font-headline text-3xl sm:text-4xl font-black uppercase tracking-tight mb-3 text-primary group-hover:text-brand-orange transition-colors">
+                  <h2 className="font-headline text-2xl sm:text-4xl font-black uppercase tracking-tight mb-3 text-primary group-hover:text-brand-orange transition-colors">
                     {proj.title}
                   </h2>
-                  <p className="font-body text-base text-primary mb-6 leading-relaxed">
+                  <p className="font-body text-sm sm:text-base text-primary mb-6 leading-relaxed">
                     {proj.description}
                   </p>
 
                   {/* Specs */}
-                  <div className="grid grid-cols-3 gap-2 py-2.5 sm:py-3 px-2.5 sm:px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6 overflow-hidden">
+                  <div className="grid grid-cols-3 gap-2 py-2 sm:py-3 px-2 sm:px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6 overflow-hidden">
                     {proj.specs.map((spec, sIdx) => (
                       <div key={sIdx} className="min-w-0">
                         <span className="font-mono text-[9px] sm:text-[10px] text-brand-muted uppercase block font-bold truncate">
@@ -129,7 +129,7 @@ export const ProjectsPage: React.FC = () => {
                         </span>
                         <span
                           title={spec.value}
-                          className={`font-headline text-sm sm:text-lg lg:text-xl font-black block truncate ${
+                          className={`font-headline text-xs sm:text-lg lg:text-xl font-black block truncate ${
                             spec.highlight ? 'text-brand-orange' : 'text-primary'
                           }`}
                         >
@@ -140,13 +140,13 @@ export const ProjectsPage: React.FC = () => {
                   </div>
 
                   {/* Action buttons */}
-                  <div className="flex flex-wrap items-center gap-3">
+                  <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                     {proj.repoUrl && (
                       <a
                         href={proj.repoUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="magnetic-btn btn-elastic inline-flex items-center gap-2 bg-primary text-white hover:bg-brand-orange font-mono text-xs font-black px-5 py-2.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider"
+                        className="magnetic-btn btn-elastic inline-flex items-center justify-center gap-2 bg-primary text-white hover:bg-brand-orange font-mono text-xs font-black px-5 py-2.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider text-center"
                       >
                         <span>GITHUB REPO</span>
                         <span className="material-symbols-outlined text-sm">terminal</span>
@@ -157,7 +157,7 @@ export const ProjectsPage: React.FC = () => {
                         href={proj.demoUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="magnetic-btn btn-elastic inline-flex items-center gap-2 bg-brand-cyan text-primary hover:bg-brand-yellow font-mono text-xs font-black px-5 py-2.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider"
+                        className="magnetic-btn btn-elastic inline-flex items-center justify-center gap-2 bg-brand-cyan text-primary hover:bg-brand-yellow font-mono text-xs font-black px-5 py-2.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider text-center"
                       >
                         <span>VISIT WEBSITE ↗</span>
                       </a>

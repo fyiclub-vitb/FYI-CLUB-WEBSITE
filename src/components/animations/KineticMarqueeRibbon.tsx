@@ -28,14 +28,15 @@ export const KineticMarqueeRibbon: React.FC<KineticMarqueeRibbonProps> = ({
   const [speedUp, setSpeedUp] = useState(false);
 
   return (
-    <div
-      className={`w-full overflow-hidden py-4 my-8 select-none border-y-3 border-primary relative z-20 ${className}`}
-      style={{
-        transform: `rotate(${angle}deg) scale(1.02)`,
-      }}
-      onMouseEnter={() => setSpeedUp(true)}
-      onMouseLeave={() => setSpeedUp(false)}
-    >
+    <div className="w-full overflow-hidden my-4 sm:my-8 py-2 relative">
+      <div
+        className={`w-[104%] -ml-[2%] overflow-hidden py-3 sm:py-4 select-none border-y-3 border-primary relative z-20 ${className}`}
+        style={{
+          transform: `rotate(${angle}deg)`,
+        }}
+        onMouseEnter={() => setSpeedUp(true)}
+        onMouseLeave={() => setSpeedUp(false)}
+      >
       <div
         className={`${bg} ${textColor} py-2.5 border-y-2 border-primary brutal-shadow-sm flex items-center transition-all`}
       >
@@ -61,6 +62,7 @@ export const KineticMarqueeRibbon: React.FC<KineticMarqueeRibbonProps> = ({
         </div>
       </div>
     </div>
-  );
+  </div>
+);
 };
 

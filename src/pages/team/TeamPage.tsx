@@ -77,14 +77,14 @@ export const TeamPage: React.FC = () => {
       />
 
       {/* Main Team Showcase */}
-      <section id="member-roster" className="w-full max-w-7xl mx-auto px-4 md:px-8 py-14 border-b-2 border-primary scroll-mt-24">
-        {/* Department Filter Tabs */}
-        <div className="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b-2 border-primary">
+      <section id="member-roster" className="w-full max-w-7xl mx-auto px-4 md:px-8 py-10 sm:py-14 border-b-2 border-primary scroll-mt-24">
+        {/* Department Filter Tabs - Horizontally scrollable on mobile */}
+        <div className="flex items-center gap-2 mb-8 pb-3 border-b-2 border-primary overflow-x-auto no-scrollbar flex-nowrap sm:flex-wrap">
           {departments.map((dept) => (
             <button
               key={dept}
               onClick={() => setSelectedDept(dept)}
-              className={`font-mono text-xs font-black uppercase px-4 py-2 border-2 border-primary transition-all ${
+              className={`font-mono text-xs font-black uppercase px-4 py-2 border-2 border-primary transition-all shrink-0 ${
                 selectedDept === dept
                   ? 'bg-brand-orange text-white brutal-shadow-sm -translate-y-0.5'
                   : 'bg-white text-primary hover:bg-brand-yellow'
@@ -96,7 +96,7 @@ export const TeamPage: React.FC = () => {
         </div>
 
         {/* Members Grid with 3D Perspective Tilt & Tactical Stamps */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {sortTeamMembers(filteredMembers).map((member) => (
             <div
               key={member.id}
@@ -108,7 +108,7 @@ export const TeamPage: React.FC = () => {
                 if (clickedControl || !member.socialLinks?.linkedin) return;
                 window.open(member.socialLinks.linkedin, '_blank', 'noopener,noreferrer');
               }}
-              className="bg-white border-2 border-primary brutal-shadow p-5 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative cursor-pointer"
+              className="bg-white border-2 border-primary brutal-shadow p-4 sm:p-5 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative cursor-pointer"
             >
               {/* Tactical Corner Crosshair */}
               <div className="absolute top-2 right-2 font-mono text-[9px] text-primary/30 group-hover:text-primary transition-colors select-none">+</div>
@@ -203,14 +203,14 @@ export const TeamPage: React.FC = () => {
       </section>
 
       {/* Faculty Coordinators & Mentorship Section */}
-      <section className="w-full bg-[#FAF8F5] py-16 border-b-2 border-primary">
+      <section className="w-full bg-[#FAF8F5] py-10 sm:py-16 border-b-2 border-primary">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="mb-10 pb-4 border-b-2 border-primary flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div className="mb-8 sm:mb-10 pb-4 border-b-2 border-primary flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
               <span className="font-mono text-xs text-brand-orange font-bold uppercase tracking-widest block mb-1">
                 // ACADEMIC ADVISORY &amp; MENTORSHIP
               </span>
-              <h2 className="font-headline text-3xl sm:text-5xl font-black uppercase text-primary tracking-tight">
+              <h2 className="font-headline text-2xl sm:text-4xl md:text-5xl font-black uppercase text-primary tracking-tight">
                 FACULTY COORDINATORS
               </h2>
             </div>
@@ -219,11 +219,11 @@ export const TeamPage: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
             {CLUB_META.facultyCoordinators.map((coordinator) => (
               <div
                 key={coordinator.name}
-                className="bg-white border-2 border-primary brutal-shadow p-6 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative"
+                className="bg-white border-2 border-primary brutal-shadow p-4 sm:p-6 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative"
               >
                 {/* Tactical Corner Crosshairs */}
                 <div className="absolute top-2 right-2 font-mono text-[9px] text-primary/30 group-hover:text-primary transition-colors select-none">+</div>

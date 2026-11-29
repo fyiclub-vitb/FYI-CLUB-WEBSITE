@@ -81,8 +81,8 @@ export const HeroSection: React.FC = () => {
 
       {/* Monumental Headline */}
       <div className="max-w-5xl mb-6 relative">
-        <h1 className="font-headline text-[48px] sm:text-[76px] md:text-[96px] lg:text-[112px] font-black uppercase leading-[0.88] tracking-tighter text-primary">
-          <span className="block font-mono text-sm sm:text-base leading-normal tracking-[0.16em] text-brand-orange mb-3">
+        <h1 className="font-headline text-[38px] sm:text-[68px] md:text-[90px] lg:text-[112px] font-black uppercase leading-[0.92] sm:leading-[0.88] tracking-tighter text-primary break-words">
+          <span className="block font-mono text-xs sm:text-base leading-normal tracking-wider sm:tracking-[0.16em] text-brand-orange mb-3 break-words">
             FYI CLUB · VIT BHOPAL | FRATERNITY OF YOUNG INNOVATORS
           </span>
           <TextScramble text="IDEAS" as="span" className="kinetic-word" triggerOnHover={true} />{' '}
@@ -96,30 +96,30 @@ export const HeroSection: React.FC = () => {
         </h1>
 
         {/* Handcrafted Marker Subtitle */}
-        <div className="mt-5 flex flex-wrap items-center gap-3">
-          <span className="font-headline text-2xl sm:text-4xl md:text-5xl font-extrabold uppercase tracking-tight text-primary">
+        <div className="mt-5 flex flex-wrap items-center gap-2 sm:gap-3">
+          <span className="font-headline text-xl sm:text-3xl md:text-5xl font-extrabold uppercase tracking-tight text-primary leading-tight">
             WE BUILD WHAT{' '}
             <span className="relative inline-block text-brand-orange underline decoration-wavy decoration-brand-yellow decoration-4 underline-offset-4">
               ACTUALLY
             </span>{' '}
             SHIPS.
           </span>
-          <span className="font-hand text-2xl sm:text-3xl text-brand-orange font-bold -rotate-3 select-none">
+          <span className="font-hand text-xl sm:text-2xl md:text-3xl text-brand-orange font-bold -rotate-3 select-none">
             ~ {CLUB_META.heroSubtitle}
           </span>
         </div>
 
         {/* Student Narrative Subtext */}
-        <p className="font-body text-base sm:text-xl text-primary font-normal max-w-2xl mt-5 leading-relaxed bg-[#FFFFFF]/70 p-4 border-l-4 border-primary brutal-shadow-sm">
+        <p className="font-body text-sm sm:text-lg md:text-xl text-primary font-normal max-w-2xl mt-5 leading-relaxed bg-[#FFFFFF]/70 p-3 sm:p-4 border-l-4 border-primary brutal-shadow-sm">
           {CLUB_META.narrative}
         </p>
       </div>
 
       {/* Action Buttons & Hand-drawn Doodle Arrow */}
-      <div className="flex flex-wrap items-center gap-4 pt-4 pb-10">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-4 pb-10">
         <a
           href="#selected-works"
-          className="magnetic-btn btn-elastic inline-flex items-center gap-2 bg-brand-orange text-white hover:bg-brand-yellow hover:text-primary font-mono text-sm md:text-base font-black px-7 py-3.5 rounded border-2 border-primary brutal-shadow-lg uppercase tracking-wider group"
+          className="magnetic-btn btn-elastic inline-flex items-center justify-center gap-2 bg-brand-orange text-white hover:bg-brand-yellow hover:text-primary font-mono text-sm md:text-base font-black px-6 sm:px-7 py-3 sm:py-3.5 rounded border-2 border-primary brutal-shadow sm:brutal-shadow-lg uppercase tracking-wider group text-center"
         >
           <span>EXPLORE OUR BUILDS ↗</span>
           <span className="material-symbols-outlined text-lg group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
@@ -128,7 +128,7 @@ export const HeroSection: React.FC = () => {
         </a>
         <a
           href="#manifesto"
-          className="magnetic-btn btn-elastic inline-flex items-center gap-2 bg-white text-primary hover:bg-brand-cyan font-mono text-sm md:text-base font-bold px-6 py-3.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider"
+          className="magnetic-btn btn-elastic inline-flex items-center justify-center gap-2 bg-white text-primary hover:bg-brand-cyan font-mono text-sm md:text-base font-bold px-6 py-3 sm:py-3.5 rounded border-2 border-primary brutal-shadow uppercase tracking-wider text-center"
         >
           <span>THE MANIFESTO ↓</span>
         </a>
@@ -141,7 +141,7 @@ export const HeroSection: React.FC = () => {
       </div>
 
       {/* 3D Tilt Metrics Cards with Corner Crosshairs */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t-2 border-primary">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 pt-4 border-t-2 border-primary">
         {CLUB_META.metrics.map((m, idx) => (
           <div
             key={idx}
@@ -149,24 +149,24 @@ export const HeroSection: React.FC = () => {
             data-tilt-max="8"
             className={`${
               m.highlight === 'yellow' ? 'bg-brand-yellow' : 'bg-white'
-            } border-2 border-primary brutal-shadow-sm p-4 relative group cursor-pointer`}
+            } border-2 border-primary brutal-shadow-sm p-3 sm:p-4 relative group cursor-pointer overflow-hidden`}
           >
             {/* Corner Crosshairs */}
             <div className="absolute top-1 left-1.5 font-mono text-[9px] text-primary/40 select-none group-hover:text-primary transition-colors">+</div>
             <div className="absolute bottom-1 right-1.5 font-mono text-[9px] text-primary/40 select-none group-hover:text-primary transition-colors">+</div>
 
-            <div className="absolute top-1 right-2 font-mono text-[9px] uppercase text-brand-muted">
+            <div className="text-right font-mono text-[8px] sm:text-[9px] uppercase text-brand-muted truncate mb-1">
               {m.stamp}
             </div>
             <span
-              className={`font-headline text-3xl md:text-4xl font-extrabold ${
+              className={`font-headline text-2xl sm:text-3xl md:text-4xl font-extrabold ${
                 m.highlight === true ? 'text-brand-orange' : 'text-primary'
-              } block leading-tight mt-1`}
+              } block leading-tight mt-0.5`}
             >
               <RollingCounter value={m.value} />
             </span>
             <span
-              className={`font-mono text-xs uppercase font-bold ${
+              className={`font-mono text-[10px] sm:text-xs uppercase font-bold block truncate ${
                 m.highlight === false && idx === 0 ? 'text-brand-orange' : 'text-primary'
               } tracking-wider`}
             >

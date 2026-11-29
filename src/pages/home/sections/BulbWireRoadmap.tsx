@@ -188,7 +188,7 @@ export const BulbWireRoadmap: React.FC = () => {
           </div>
 
           {/* Mobile Vertical Wire Spine */}
-          <div className="lg:hidden absolute left-5 top-2 bottom-2 w-3 bg-[#111111] z-0 rounded-full">
+          <div className="lg:hidden absolute left-3 sm:left-5 top-2 bottom-2 w-2.5 sm:w-3 bg-[#111111] z-0 rounded-full">
             <div
               className={`w-full bg-gradient-to-b from-brand-cyan via-blue-600 to-brand-orange transition-all duration-300 rounded-full ${powerOn ? 'shadow-[0_0_14px_#00E5FF]' : 'opacity-20'
                 }`}
@@ -199,7 +199,7 @@ export const BulbWireRoadmap: React.FC = () => {
           </div>
 
           {/* 5 Milestone Stations Along the Path */}
-          <div className="flex flex-col gap-24 lg:gap-32 relative z-20">
+          <div className="flex flex-col gap-14 sm:gap-24 lg:gap-32 relative z-20">
             {ROADMAP_MILESTONES.map((m, idx) => {
               const isEven = idx % 2 === 0;
               const isSelected = activeStation === idx;
@@ -211,40 +211,40 @@ export const BulbWireRoadmap: React.FC = () => {
                     }`}
                 >
                   {/* Floating Pill Container (Text Bubble) */}
-                  <div className="w-full lg:w-[46%] pl-12 lg:pl-0">
+                  <div className="w-full lg:w-[46%] pl-7 sm:pl-12 lg:pl-0">
                     <div
                       data-tilt
                       onClick={() => handleSelectStation(idx)}
-                      className={`relative bg-white border-3 border-primary p-6 sm:p-8 rounded-3xl brutal-shadow transition-all duration-300 cursor-pointer group ${isSelected
+                      className={`relative bg-white border-2 sm:border-3 border-primary p-4 sm:p-8 rounded-2xl sm:rounded-3xl brutal-shadow transition-all duration-300 cursor-pointer group ${isSelected
                         ? 'border-brand-orange brutal-shadow-orange ring-2 ring-brand-orange/40'
                         : 'hover:border-primary hover:brutal-shadow-md'
                         }`}
                     >
                       {/* Terminal Connection Screw Node */}
-                      <div className="absolute -top-3 left-8 w-6 h-6 bg-[#111111] rounded-full border-2 border-white flex items-center justify-center font-mono text-brand-cyan text-[10px] font-black">
+                      <div className="absolute -top-2.5 left-6 sm:left-8 w-5 sm:w-6 h-5 sm:h-6 bg-[#111111] rounded-full border-2 border-white flex items-center justify-center font-mono text-brand-cyan text-[9px] sm:text-[10px] font-black">
                         ⚡
                       </div>
 
                       {/* Pill Header Badge Bar */}
-                      <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                        <div className="flex items-center gap-2">
-                          <span className="font-mono text-xs font-black bg-primary text-white px-2 py-0.5 rounded">
+                      <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-3 mb-3 sm:mb-4">
+                        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                          <span className="font-mono text-[11px] sm:text-xs font-black bg-primary text-white px-2 py-0.5 rounded">
                             STEP {m.step}
                           </span>
                           <span
-                            className={`font-mono text-xs font-bold px-2 py-0.5 rounded border border-primary ${m.tagBg || 'bg-brand-yellow text-primary'
+                            className={`font-mono text-[10px] sm:text-xs font-bold px-2 py-0.5 rounded border border-primary ${m.tagBg || 'bg-brand-yellow text-primary'
                               }`}
                           >
                             {m.tag}
                           </span>
                         </div>
-                        <span className="font-mono text-xs font-extrabold text-brand-muted uppercase">
+                        <span className="font-mono text-[11px] sm:text-xs font-extrabold text-brand-muted uppercase">
                           {m.date}
                         </span>
                       </div>
 
                       {/* Main Title & Subtitle */}
-                      <h3 className="font-headline text-2xl sm:text-3xl font-black uppercase text-primary tracking-tight leading-tight mb-2 group-hover:text-brand-orange transition-colors">
+                      <h3 className="font-headline text-xl sm:text-3xl font-black uppercase text-primary tracking-tight leading-tight mb-2 group-hover:text-brand-orange transition-colors">
                         {m.title}
                       </h3>
                       <div className="font-mono text-xs text-brand-orange font-bold uppercase tracking-wider mb-4">

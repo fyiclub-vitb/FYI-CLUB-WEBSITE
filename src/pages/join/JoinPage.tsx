@@ -46,10 +46,10 @@ export const JoinPage: React.FC = () => {
         subtitle="No memorized syntax trivia. Tell us what you build, break, or solder late into the night. Join the Fraternity of Young Innovators at VIT Bhopal University."
       />
 
-      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-10 sm:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
           {/* Left Form Area */}
-          <div className="lg:col-span-7 bg-white border-2 border-primary brutal-shadow-lg p-6 sm:p-10">
+          <div className="lg:col-span-7 bg-white border-2 border-primary brutal-shadow sm:brutal-shadow-lg p-4 sm:p-8 md:p-10">
             {result ? (
               <div className="text-center py-10">
                 <div className="w-16 h-16 bg-brand-cyan border-2 border-primary brutal-shadow-sm rounded-full flex items-center justify-center mx-auto mb-4">
@@ -169,7 +169,7 @@ export const JoinPage: React.FC = () => {
                           guildInterest: e.target.value as JoinApplication['guildInterest'],
                         })
                       }
-                      className="w-full bg-[#F6F3EB] border-2 border-primary p-3 font-mono text-sm focus:outline-none focus:bg-white focus:border-brand-orange"
+                      className="w-full max-w-full bg-[#F6F3EB] border-2 border-primary p-2.5 sm:p-3 font-mono text-xs sm:text-sm focus:outline-none focus:bg-white focus:border-brand-orange truncate"
                     >
                       <option value="Technical Team">Technical Team (Full-Stack, WebGL, Unity, Open Source &amp; Systems)</option>
                       <option value="Design & Content">Design &amp; Content Team (UI/UX, Visual Identity, 3D &amp; Creative Content)</option>

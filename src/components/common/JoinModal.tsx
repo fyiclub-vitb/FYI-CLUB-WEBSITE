@@ -53,8 +53,8 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
   };
 
   return (
-    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
-      <div className="relative w-full max-w-xl bg-[#F6F3EB] border-4 border-primary brutal-shadow-lg p-6 sm:p-8 max-h-[90vh] overflow-y-auto">
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-4 bg-black/60 backdrop-blur-sm">
+      <div className="relative w-full max-w-xl bg-[#F6F3EB] border-3 sm:border-4 border-primary brutal-shadow sm:brutal-shadow-lg p-4 sm:p-8 max-h-[92vh] overflow-y-auto">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -113,7 +113,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                   placeholder="e.g. Alex Rivera"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                  className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                 />
               </div>
 
@@ -128,7 +128,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                     placeholder={VIT_EMAIL_PLACEHOLDER}
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                    className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                   />
                 </div>
                 <div>
@@ -141,7 +141,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                     placeholder="e.g. 24BCG10042"
                     value={formData.regNumber}
                     onChange={(e) => setFormData({ ...formData, regNumber: e.target.value })}
-                    className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                    className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                   />
                 </div>
               </div>
@@ -158,7 +158,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                       guildInterest: e.target.value as JoinApplication['guildInterest'],
                     })
                   }
-                  className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                  className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                 >
                   <option value="Technical Team">Technical Team (Full-Stack, WebGL, Unity, Open Source &amp; Systems)</option>
                   <option value="Design & Content">Design &amp; Content Team (UI/UX, Visual Identity, 3D &amp; Creative Content)</option>
@@ -179,7 +179,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                   placeholder="github.com/yourhandle or portfolio url"
                   value={formData.githubOrPortfolio}
                   onChange={(e) => setFormData({ ...formData, githubOrPortfolio: e.target.value })}
-                  className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                  className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                 />
               </div>
 
@@ -192,7 +192,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                   placeholder="Tell us about a project, a late-night debugging story, or something you want to build."
                   value={formData.aboutYou}
                   onChange={(e) => setFormData({ ...formData, aboutYou: e.target.value })}
-                  className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
+                  className="w-full max-w-full bg-white border-2 border-primary p-2 sm:p-2.5 font-mono text-xs sm:text-sm focus:outline-none focus:border-brand-orange truncate"
                 />
               </div>
 

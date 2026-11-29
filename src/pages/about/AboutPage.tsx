@@ -16,11 +16,11 @@ export const AboutPage: React.FC = () => {
       />
 
       {/* Main Broadside Narrative */}
-      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          <div className="lg:col-span-8 flex flex-col gap-6 font-body text-lg leading-relaxed text-primary">
+      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-10 sm:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10">
+          <div className="lg:col-span-8 flex flex-col gap-6 font-body text-base sm:text-lg leading-relaxed text-primary">
             {/* Official Guild Identity & Motto Card */}
-            <div className="bg-brand-yellow/30 border-2 border-primary brutal-shadow p-6">
+            <div className="bg-brand-yellow/30 border-2 border-primary brutal-shadow p-4 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3 border-b-2 border-primary pb-2">
                 <span className="font-mono text-xs font-black uppercase text-brand-orange">
                   // OFFICIAL GUILD IDENTITY
@@ -29,7 +29,7 @@ export const AboutPage: React.FC = () => {
                   {CLUB_META.motto}
                 </span>
               </div>
-              <h3 className="font-headline text-xl sm:text-2xl font-black uppercase text-primary mb-2">
+              <h3 className="font-headline text-lg sm:text-2xl font-black uppercase text-primary mb-2">
                 {CLUB_META.tagline}
               </h3>
               <p className="font-body text-sm sm:text-base text-primary font-medium leading-relaxed mb-4">
@@ -42,10 +42,10 @@ export const AboutPage: React.FC = () => {
               </div>
             </div>
 
-            <h2 className="font-headline text-3xl sm:text-4xl font-black uppercase tracking-tight text-primary">
+            <h2 className="font-headline text-2xl sm:text-4xl font-black uppercase tracking-tight text-primary">
               THE MANIFESTO: CODE THAT RUNS &gt; PITCH DECKS
             </h2>
-            <p className="bg-white p-6 border-2 border-primary brutal-shadow-sm font-medium">
+            <p className="bg-white p-4 sm:p-6 border-2 border-primary brutal-shadow-sm font-medium">
               University curricula test short-term memorization. Hackathon judges reward smooth-talking sales pitches. But the real world demands architects who stay calm when a kernel build throws an obscure error at 3:45 AM.
             </p>
             <p>

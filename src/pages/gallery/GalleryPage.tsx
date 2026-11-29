@@ -68,13 +68,13 @@ export const GalleryPage: React.FC = () => {
         subtitle="Raw visual evidence of what happens when FYI Club students at VIT Bhopal skip PowerPoint pitches and build directly on the workbench."
       />
 
-      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-10 sm:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
           {PHOTOS.map((photo) => (
             <div
               key={photo.id}
               onClick={() => setActivePhoto(photo)}
-              className={`bg-white p-5 border-2 border-primary brutal-shadow-lg ${photo.rotate} hover:rotate-0 hover:-translate-y-2 transition-all duration-300 cursor-pointer group`}
+              className={`bg-white p-4 sm:p-5 border-2 border-primary brutal-shadow sm:brutal-shadow-lg rotate-0 sm:${photo.rotate} hover:rotate-0 hover:-translate-y-2 transition-all duration-300 cursor-pointer group`}
             >
               {/* Tape Strips on Polaroid */}
               <div className="relative">

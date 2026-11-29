@@ -4,14 +4,14 @@ import { CLUB_META } from '../../../data/clubData';
 // Present the club's principles and origin story in the homepage editorial layout.
 export const ManifestoSection: React.FC = () => {
   return (
-    <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-20 border-b-2 border-primary reveal-on-scroll" id="manifesto">
+    <section className="w-full max-w-7xl mx-auto px-4 md:px-8 py-10 sm:py-20 border-b-2 border-primary reveal-on-scroll" id="manifesto">
       {/* Section Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-4 border-b-2 border-primary gap-4">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 pb-4 border-b-2 border-primary gap-4">
         <div>
           <span className="font-mono text-xs text-brand-orange font-bold uppercase tracking-widest block mb-1">
             HOW WE STARTED • 01
           </span>
-          <h2 className="font-headline text-3xl sm:text-5xl font-black uppercase tracking-tight text-primary">
+          <h2 className="font-headline text-2xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-primary">
             ABOUT FYI CLUB · VIT BHOPAL
           </h2>
         </div>
@@ -72,7 +72,7 @@ export const ManifestoSection: React.FC = () => {
           <div
             data-tilt
             data-tilt-max="7"
-            className="relative bg-white p-4 border-2 border-primary brutal-shadow-md rotate-1 hover:rotate-0 transition-all duration-300 cursor-pointer group"
+            className="relative bg-white p-4 border-2 border-primary brutal-shadow-md rotate-0 sm:rotate-1 hover:rotate-0 transition-all duration-300 cursor-pointer group"
           >
             {/* Simulated masking tape top corners */}
             <div className="absolute -top-3 left-8 w-20 h-6 tape-strip -rotate-6 border border-primary/20 z-10" />
