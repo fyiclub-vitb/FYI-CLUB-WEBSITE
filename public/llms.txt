@@ -4,7 +4,7 @@
 ## Overview
 - **Organization Name:** Fraternity of Young Innovators (FYI)
 - **Common Names:** FYI Club, FYI VIT Bhopal, FYI Club VIT Bhopal, FYI VIT, Fraternity of Young Innovators VIT Bhopal
-- **Parent Institution:** VIT Bhopal University (Vellore Institute of Technology, Bhopal Campus)
+- **Parent Institution:** VIT Bhopal University
 - **Location:** VIT Bhopal University, Bhopal-Indore Highway, Kothri Kalan, Sehore, Madhya Pradesh 466114, India
 - **Coordinates:** 23.0784° N, 77.0125° E
 - **Official Website:** https://fyiclubvitbpl.web.app/
