@@ -76,7 +76,13 @@ export interface JoinApplication {
   email: string;
   regNumber: string;
   githubOrPortfolio: string;
-  guildInterest: 'Software' | 'Hardware' | 'Design & Creative' | 'Ecosystem & Growth';
+  guildInterest:
+    | 'Technical Team'
+    | 'Design & Content'
+    | 'Event Management'
+    | 'Photography'
+    | 'PR & Outreach'
+    | 'Social Media';
   aboutYou: string;
   createdAt: string;
 }

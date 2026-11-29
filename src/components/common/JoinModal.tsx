@@ -16,7 +16,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
     email: '',
     regNumber: '',
     githubOrPortfolio: '',
-    guildInterest: 'Software',
+    guildInterest: 'Technical Team',
     aboutYou: prefilledEvent ? `Interested in event pass: ${prefilledEvent}` : '',
   });
 
@@ -148,7 +148,7 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
 
               <div>
                 <label className="block font-bold uppercase text-primary mb-1">
-                  PRIMARY GUILD WING *
+                  PRIMARY WING / SQUAD INTEREST *
                 </label>
                 <select
                   value={formData.guildInterest}
@@ -160,10 +160,12 @@ export const JoinModal: React.FC<JoinModalProps> = ({ isOpen, onClose, prefilled
                   }
                   className="w-full bg-white border-2 border-primary p-2.5 font-mono text-sm focus:outline-none focus:border-brand-orange"
                 >
-                  <option value="Software">Software &amp; Systems (Rust, TypeScript, Go)</option>
-                  <option value="Hardware">Hardware &amp; Robotics (STM32, ROS 2, PCB Design)</option>
-                  <option value="Design & Creative">Design &amp; Creative (WebGL Shaders, 3D, Editorial)</option>
-                  <option value="Ecosystem & Growth">Ecosystem &amp; Hackathons (Bounties, Grants, Ops)</option>
+                  <option value="Technical Team">Technical Team (Full-Stack, WebGL, Unity, Open Source &amp; Systems)</option>
+                  <option value="Design & Content">Design &amp; Content Team (UI/UX, Visual Identity, 3D &amp; Creative Content)</option>
+                  <option value="Event Management">Event Management Team (AdVITya Showcases, Hackathons &amp; Operations)</option>
+                  <option value="Photography">Photography Team (Campus Coverage, Visual Archives &amp; Media Production)</option>
+                  <option value="PR & Outreach">PR &amp; Outreach Team (Corporate Sponsorships, Industry Relations &amp; Outreach)</option>
+                  <option value="Social Media">Social Media Team (Digital Marketing, Community Presence &amp; Campaigns)</option>
                 </select>
               </div>
 

@@ -375,6 +375,6 @@ Use this quick checklist to track your content gathering:
 * [ ] **Social Media Links (`clubMeta.ts`):** Verified Discord, LinkedIn, Instagram, and GitHub URLs.
 * [ ] **Projects (`projects.ts`):** Add 3 specs each (Status, Tech Stack, Type) and add missing GitHub or Live Demo links.
 * [ ] **Team Members (`/admin` / Firestore):** Names, positions, squads, photos, handles, LinkedIn links for Executive Council and 6 Squads.
-* [ ] **Join Dropdown (`JoinPage.tsx`):** Sync the interest options with the 6 official squads.
+* [x] **Join Dropdown (`JoinPage.tsx` & `JoinModal.tsx`):** Synced interest options with the 6 official squads (Technical Team, Design & Content, Event Management, Photography, PR & Outreach, Social Media).
 * [ ] **FAQs (`faqs.ts`):** Confirm or update questions regarding freshers, OD, and recruitments.
 * [ ] **Footer Contact (`Footer.tsx`):** Add official contact email.

@@ -45,10 +45,12 @@ function toFirestoreDoc(data: Record<string, unknown>) {
 }
 
 const GUILD_INTERESTS = new Set([
-  'Software',
-  'Hardware',
-  'Design & Creative',
-  'Ecosystem & Growth',
+  'Technical Team',
+  'Design & Content',
+  'Event Management',
+  'Photography',
+  'PR & Outreach',
+  'Social Media',
 ]);
 
 function validateApplication(application: JoinApplication): JoinApplication {
