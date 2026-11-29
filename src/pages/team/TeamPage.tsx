@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { PageHeader } from '../../components/common/PageHeader';
-import { formatInstagramHandle, getInstagramUrl, mapPublishedTeamMember, sortTeamMembers } from '../../data/team';
+import { formatInstagramHandle, getInstagramUrl, mapPublishedTeamMember, sortTeamMembers, TEAM_MEMBERS } from '../../data/team';
 import { Link } from 'react-router-dom';
 import { KineticMarqueeRibbon, TextScramble } from '../../components/animations';
 import { collection, getDocs, query, where } from 'firebase/firestore';
@@ -18,7 +18,7 @@ const CLUB_TEAMS = [
 
 export const TeamPage: React.FC = () => {
   const [selectedDept, setSelectedDept] = useState<string>('ALL');
-  const [members, setMembers] = useState<TeamMember[]>([]);
+  const [members, setMembers] = useState<TeamMember[]>(TEAM_MEMBERS);
 
   const selectSquad = (department: string) => {
     setSelectedDept(department);
@@ -28,10 +28,13 @@ export const TeamPage: React.FC = () => {
   useEffect(() => {
     let active = true;
     void getDocs(query(collection(db, 'teamMembers'), where('isPublished', '==', true))).then((snapshot) => {
-      if (active) setMembers(sortTeamMembers(snapshot.docs
-        .map((entry) => mapPublishedTeamMember(entry.id, entry.data()))
-        .filter((member): member is TeamMember => member !== null)));
-    }).catch(() => { if (active) setMembers([]); });
+      if (active) {
+        const published = sortTeamMembers(snapshot.docs
+          .map((entry) => mapPublishedTeamMember(entry.id, entry.data()))
+          .filter((member): member is TeamMember => member !== null));
+        setMembers(published.length > 0 ? published : TEAM_MEMBERS);
+      }
+    }).catch(() => { if (active) setMembers(TEAM_MEMBERS); });
     return () => { active = false; };
   }, []);
 
@@ -102,7 +105,7 @@ export const TeamPage: React.FC = () => {
               onClick={(event) => {
                 const clickedControl = (event.target as HTMLElement).closest('a, button, input, select, textarea, [role="button"]');
                 if (clickedControl || !member.socialLinks?.linkedin) return;
-                window.location.assign(member.socialLinks.linkedin);
+                window.open(member.socialLinks.linkedin, '_blank', 'noopener,noreferrer');
               }}
               className="bg-white border-2 border-primary brutal-shadow p-5 flex flex-col group hover:-translate-y-1 transition-all duration-300 relative cursor-pointer"
             >
@@ -149,9 +152,13 @@ export const TeamPage: React.FC = () => {
               </span>
 
               {/* Quote Block */}
-              <div className="bg-[#F6F3EB] border border-primary p-2.5 font-mono text-[11px] text-primary mb-4 leading-relaxed font-medium">
-                {member.quote}
-              </div>
+              {member.quote?.trim() ? (
+                <div className="bg-[#F6F3EB] border border-primary p-2.5 font-mono text-[11px] text-primary mb-4 leading-relaxed font-medium">
+                  "{member.quote}"
+                </div>
+              ) : (
+                <div className="mb-4" />
+              )}
 
               {/* Footer Links */}
               <div className="mt-auto pt-3 border-t border-primary/20 flex items-center justify-between font-mono text-xs text-brand-muted">
@@ -166,7 +173,9 @@ export const TeamPage: React.FC = () => {
                   >
                     {formatInstagramHandle(member.handle)}
                   </a>
-                ) : <span className="font-bold text-primary">{member.handle}</span>}
+                ) : (
+                  <span className="font-bold text-primary">{member.handle || ''}</span>
+                )}
                 <div className="flex items-center gap-2">
                   {member.socialLinks?.linkedin && (
                     <a

@@ -5,18 +5,17 @@ import { Link } from 'react-router-dom';
 import { KineticMarqueeRibbon, ImageShutterCurtain } from '../../components/animations';
 
 export const ProjectsPage: React.FC = () => {
-  const [filter, setFilter] = useState<'ALL' | 'SOFTWARE' | 'AI' | 'HARDWARE'>('ALL');
+  type FilterCategory = 'ALL' | 'WEB APPS' | 'OPEN SOURCE' | 'GAMES' | 'AUTOMATION';
+  const [filter, setFilter] = useState<FilterCategory>('ALL');
 
-  // Each category maps to the project record currently assigned to it.
-  // const filteredProjects = PROJECTS.filter((proj) => {
-  //   if (filter === 'ALL') return true;
-  //   if (filter === 'SOFTWARE') return proj.id === 'aether-os';
-  //   if (filter === 'AI') return proj.id === 'neurocanvas';
-  //   if (filter === 'HARDWARE') return proj.id === 'pulsebotics';
-  //   return true;
-  // });
-
-  const filteredProjects = PROJECTS;
+  const filteredProjects = PROJECTS.filter((proj) => {
+    if (filter === 'ALL') return true;
+    if (filter === 'WEB APPS') return proj.tags.some((t) => /web|workspace|community/i.test(t));
+    if (filter === 'OPEN SOURCE') return proj.tags.some((t) => /open source/i.test(t)) || Boolean(proj.repoUrl);
+    if (filter === 'GAMES') return proj.tags.some((t) => /game|puzzle/i.test(t));
+    if (filter === 'AUTOMATION') return proj.tags.some((t) => /automation|attendance|scheduling|management/i.test(t));
+    return true;
+  });
 
   return (
     <div className="w-full">
@@ -40,11 +39,10 @@ export const ProjectsPage: React.FC = () => {
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-brand-orange animate-pulse" />
             <span className="font-black uppercase text-primary">
-              {/* [PREVIEW ARCHIVE • DUMMY CONTENT] */}
-              [Showcase your Build !]
+              [Showcase Your Build]
             </span>
             <span className="text-brand-muted hidden sm:inline">
-              —  Cohort 2026 builds are in development.
+              — Official Cohort 2026 builds are actively shipping.
             </span>
           </div>
           <Link to="/join" className="font-black text-brand-orange hover:underline uppercase shrink-0">
@@ -52,11 +50,12 @@ export const ProjectsPage: React.FC = () => {
           </Link>
         </div>
 
-        {/* Filter Navigation */}
-        {/* <div className="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b-2 border-primary">
-          {(['ALL', 'SOFTWARE', 'AI', 'HARDWARE'] as const).map((tab) => (
+        {/* Dynamic Category Filter Navigation */}
+        <div className="flex flex-wrap items-center gap-2 mb-10 pb-4 border-b-2 border-primary">
+          {(['ALL', 'WEB APPS', 'OPEN SOURCE', 'GAMES', 'AUTOMATION'] as const).map((tab) => (
             <button
               key={tab}
+              type="button"
               onClick={() => setFilter(tab)}
               className={`font-mono text-xs font-black uppercase px-4 py-2 border-2 border-primary transition-all ${
                 filter === tab
@@ -64,10 +63,10 @@ export const ProjectsPage: React.FC = () => {
                   : 'bg-white text-primary hover:bg-brand-yellow'
               }`}
             >
-              {tab === 'ALL' ? 'ALL ARTIFACTS' : `${tab} WING`}
+              {tab === 'ALL' ? 'ALL ARTIFACTS' : tab}
             </button>
           ))}
-        </div> */}
+        </div>
 
         {/* Project Grid */}
         <div className="flex flex-col gap-12">
@@ -122,14 +121,15 @@ export const ProjectsPage: React.FC = () => {
                   </p>
 
                   {/* Specs */}
-                  <div className="grid grid-cols-3 gap-2 py-3 px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6">
+                  <div className="grid grid-cols-3 gap-2 py-2.5 sm:py-3 px-2.5 sm:px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6 overflow-hidden">
                     {proj.specs.map((spec, sIdx) => (
-                      <div key={sIdx}>
-                        <span className="font-mono text-[10px] text-brand-muted uppercase block font-bold">
+                      <div key={sIdx} className="min-w-0">
+                        <span className="font-mono text-[9px] sm:text-[10px] text-brand-muted uppercase block font-bold truncate">
                           {spec.label}
                         </span>
                         <span
-                          className={`font-headline text-xl font-black ${
+                          title={spec.value}
+                          className={`font-headline text-sm sm:text-lg lg:text-xl font-black block truncate ${
                             spec.highlight ? 'text-brand-orange' : 'text-primary'
                           }`}
                         >

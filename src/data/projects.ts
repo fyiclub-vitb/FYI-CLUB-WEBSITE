@@ -6,7 +6,6 @@ import swiftcheckImg from '../assets/images/swiftcheck.webp';
 import fyiWebsiteImg from '../assets/images/fyi-website.webp';
 
 // PROJECTS & EXPERIMENTS
-
 export const PROJECTS: Project[] = [
   {
     id: "chakravyuh",
@@ -15,11 +14,14 @@ export const PROJECTS: Project[] = [
     tags: ["Game", "Web", "Multiplayer", "Puzzle"],
     description: "A multiplayer espionage puzzle game that combines strategy, deduction, and teamwork. Players collaborate to solve complex challenges, decode encrypted messages, and outwit opponents in a race against time.",
     specs: [
-      { label: "Status", value: "Completed" },
+      { label: "Status", value: "Completed", highlight: true },
+      { label: "Tech Stack", value: "Web / Node" },
+      { label: "Type", value: "Multiplayer" },
     ],
     image: chakravyuhImg,
     version: "v1.4 • Web",
-    repoUrl: "https://github.com/fyiclub-vitb/Chakravyuh"
+    repoUrl: "https://github.com/fyiclub-vitb/Chakravyuh",
+    demoUrl: "https://github.com/fyiclub-vitb/Chakravyuh"
   },
   {
     id: "worklin",
@@ -28,10 +30,13 @@ export const PROJECTS: Project[] = [
     tags: ["Open Source", "Workspace", "Productivity", "Collaborative"],
     description: "An open-source workspace platform inspired by Notion. WorkLin combines block-based editing with real-time collaboration, AI assistance, and enterprise-grade features.",
     specs: [
-        { label: "Status", value: "Completed" },
+      { label: "Status", value: "Live", highlight: true },
+      { label: "Tech Stack", value: "Next.js / TS" },
+      { label: "Type", value: "Open Source" },
     ],
     image: worklinImg,
     version: "Web App • Open Source",
+    repoUrl: "https://github.com/fyiclub-vitb/WorkLin",
     demoUrl: "https://worklin-fyi.vercel.app/"
   },
   {
@@ -41,10 +46,13 @@ export const PROJECTS: Project[] = [
     tags: ["Web", "Scheduling", "Management", "AI"],
     description: "An open-source platform for scheduling people, managing events, and coordinating registrations, from 1-on-1 meetings to hackathons, workshops, and group sessions.",
     specs: [
-      { label: "Status", value: "Completed" },
+      { label: "Status", value: "Live", highlight: true },
+      { label: "Tech Stack", value: "React / AI" },
+      { label: "Type", value: "Event Tool" },
     ],
     image: schedlyxImg,
     version: "Web App • Open Source",
+    repoUrl: "https://github.com/fyiclub-vitb/Schedlyx",
     demoUrl: "https://schedlyx-fyi.vercel.app/"
   },
   {
@@ -54,10 +62,13 @@ export const PROJECTS: Project[] = [
     tags: ["Attendance", "Management", "Automation"],
     description: "An attendance management platform built to streamline campus operations. SwiftCheck replaces manual attendance with an automated system that saves time, reduces errors, and provides useful insights.",
     specs: [
-      { label: "Status", value: "Completed" },
+      { label: "Status", value: "Live", highlight: true },
+      { label: "Tech Stack", value: "Web / TS" },
+      { label: "Impact", value: "Campus" },
     ],
     image: swiftcheckImg,
     version: "Web App • Live",
+    repoUrl: "https://github.com/fyiclub-vitb/SwiftCheck-FYI",
     demoUrl: "https://swiftcheck-fyi.vercel.app/"
   },
   {
@@ -67,7 +78,9 @@ export const PROJECTS: Project[] = [
     tags: ["Web", "Community", "Interactive"],
     description: "The official website of FYI Club at VIT Bhopal, a space for students to explore technology and innovation, and to find the club's projects and events.",
     specs: [
-      { label: "Status", value: "Completed" },
+      { label: "Status", value: "Live", highlight: true },
+      { label: "Tech Stack", value: "React / Vite" },
+      { label: "Type", value: "Official" },
     ],
     image: fyiWebsiteImg,
     version: "Website • Live",

@@ -100,14 +100,15 @@ export const SelectedWorks: React.FC = () => {
                   </p>
 
                   {/* Specs */}
-                  <div className="grid grid-cols-3 gap-2 py-3 px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6">
+                  <div className="grid grid-cols-3 gap-2 py-2.5 sm:py-3 px-2.5 sm:px-4 bg-[#F6F3EB] border-2 border-primary brutal-shadow-sm mb-6 overflow-hidden">
                     {proj.specs.map((spec, sIdx) => (
-                      <div key={sIdx}>
-                        <span className="font-mono text-[10px] text-brand-muted uppercase block font-bold">
+                      <div key={sIdx} className="min-w-0">
+                        <span className="font-mono text-[9px] sm:text-[10px] text-brand-muted uppercase block font-bold truncate">
                           {spec.label}
                         </span>
                         <span
-                          className={`font-headline text-xl font-black ${
+                          title={spec.value}
+                          className={`font-headline text-sm sm:text-lg lg:text-xl font-black block truncate ${
                             spec.highlight ? 'text-brand-orange' : 'text-primary'
                           }`}
                         >

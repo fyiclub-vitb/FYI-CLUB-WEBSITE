@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { collection, getDocs, query, where } from 'firebase/firestore';
-import { formatInstagramHandle, getInstagramUrl, mapPublishedTeamMember, sortTeamMembers } from '../../../data/team';
+import { formatInstagramHandle, getInstagramUrl, mapPublishedTeamMember, sortTeamMembers, TEAM_MEMBERS } from '../../../data/team';
 import { db } from '../../../lib/firebaseClient';
 import type { TeamMember } from '../../../types';
 import { Link } from 'react-router-dom';
 
 export const GuildTeam: React.FC = () => {
-  const [featuredMembers, setFeaturedMembers] = useState<TeamMember[]>([]);
-  const [teamCount, setTeamCount] = useState(0);
+  const [featuredMembers, setFeaturedMembers] = useState<TeamMember[]>(TEAM_MEMBERS.slice(0, 4));
+  const [teamCount, setTeamCount] = useState(TEAM_MEMBERS.length);
 
   useEffect(() => {
     let active = true;
@@ -17,13 +17,14 @@ export const GuildTeam: React.FC = () => {
         const publishedMembers = sortTeamMembers(snapshot.docs
           .map((entry) => mapPublishedTeamMember(entry.id, entry.data()))
           .filter((member): member is TeamMember => member !== null));
-        setTeamCount(publishedMembers.length);
-        setFeaturedMembers(publishedMembers.slice(0, 4));
+        const list = publishedMembers.length > 0 ? publishedMembers : TEAM_MEMBERS;
+        setTeamCount(list.length);
+        setFeaturedMembers(list.slice(0, 4));
       })
       .catch(() => {
         if (active) {
-          setTeamCount(0);
-          setFeaturedMembers([]);
+          setTeamCount(TEAM_MEMBERS.length);
+          setFeaturedMembers(TEAM_MEMBERS.slice(0, 4));
         }
       });
     return () => { active = false; };
@@ -57,7 +58,7 @@ export const GuildTeam: React.FC = () => {
             onClick={(event) => {
               const clickedControl = (event.target as HTMLElement).closest('a, button, input, select, textarea, [role="button"]');
               if (clickedControl || !member.socialLinks?.linkedin) return;
-              window.location.assign(member.socialLinks.linkedin);
+              window.open(member.socialLinks.linkedin, '_blank', 'noopener,noreferrer');
             }}
             className="bg-white border-2 border-primary brutal-shadow p-5 flex flex-col group hover:-translate-y-1 transition-transform cursor-pointer relative"
           >
@@ -94,9 +95,13 @@ export const GuildTeam: React.FC = () => {
               {member.specialty}
             </span>
 
-            <div className="bg-[#F6F3EB] border border-primary p-2 font-mono text-[11px] text-primary mb-4">
-              {member.quote}
-            </div>
+            {member.quote?.trim() ? (
+              <div className="bg-[#F6F3EB] border border-primary p-2 font-mono text-[11px] text-primary mb-4">
+                "{member.quote}"
+              </div>
+            ) : (
+              <div className="mb-4" />
+            )}
 
             <div className="mt-auto font-mono text-xs text-brand-muted flex items-center justify-between border-t border-primary/20 pt-2">
               {getInstagramUrl(member.handle) ? (

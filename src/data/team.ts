@@ -120,5 +120,132 @@ export function mapPublishedTeamMember(id: string, raw: Record<string, unknown>)
   };
 }
 
-// Published profiles come from Firestore; there is no bundled sample roster.
-export const TEAM_MEMBERS: TeamMember[] = [];
+// Fallback core council roster (active if Firestore has 0 published entries)
+export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    id: "fyi-president",
+    name: "President • FYI",
+    initials: "PR",
+    department: "Executive Council",
+    displayGroup: "Executive Council",
+    position: "President",
+    roleTag: "PRESIDENT",
+    roleBg: "bg-brand-orange text-white",
+    avatarBg: "bg-brand-yellow",
+    textColor: "text-primary",
+    specialty: "Club Strategy & Architecture",
+    quote: "Building what matters, from hostel debates to national tech deployments.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/company/fyiclub"
+    }
+  },
+  {
+    id: "fyi-vp",
+    name: "Vice President • FYI",
+    initials: "VP",
+    department: "Executive Council",
+    displayGroup: "Executive Council",
+    position: "Vice President",
+    roleTag: "VICE PRESIDENT",
+    roleBg: "bg-brand-cyan text-primary",
+    avatarBg: "bg-brand-orange text-white",
+    textColor: "text-white",
+    specialty: "Operations & Cross-Squad Sync",
+    quote: "Empowering every student builder to turn wild concepts into working repos.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/company/fyiclub"
+    }
+  },
+  {
+    id: "fyi-tech-lead",
+    name: "Technical Lead",
+    initials: "TL",
+    department: "Technical Team",
+    displayGroup: "Technical Team",
+    position: "Lead",
+    roleTag: "TECH LEAD",
+    roleBg: "bg-primary text-white",
+    avatarBg: "bg-brand-cyan",
+    textColor: "text-primary",
+    specialty: "Full-Stack & Systems Craft",
+    quote: "Zero slide decks. Code that compiles and runs in production.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://github.com/fyiclub-vitb"
+    }
+  },
+  {
+    id: "fyi-design-lead",
+    name: "Design & Content Lead",
+    initials: "DL",
+    department: "Design & Content",
+    displayGroup: "Design & Content",
+    position: "Lead",
+    roleTag: "DESIGN LEAD",
+    roleBg: "bg-brand-orange text-white",
+    avatarBg: "bg-brand-yellow",
+    textColor: "text-primary",
+    specialty: "Editorial & WebGL Aesthetics",
+    quote: "Systems without taste are incomplete. Brutal, tactile visual craft.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/company/fyiclub"
+    }
+  },
+  {
+    id: "fyi-events-lead",
+    name: "Event Operations Lead",
+    initials: "EL",
+    department: "Event Management",
+    displayGroup: "Event Management",
+    position: "Lead",
+    roleTag: "EVENT LEAD",
+    roleBg: "bg-brand-cyan text-primary",
+    avatarBg: "bg-primary text-white",
+    textColor: "text-white",
+    specialty: "Hackathons & Sprint Ops",
+    quote: "36-hour sleepless sprints, pizza, chai, and working hardware prototypes.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/company/fyiclub"
+    }
+  },
+  {
+    id: "fyi-pr-lead",
+    name: "PR & Outreach Lead",
+    initials: "OL",
+    department: "PR & Outreach",
+    displayGroup: "PR & Outreach",
+    position: "Lead",
+    roleTag: "OUTREACH LEAD",
+    roleBg: "bg-brand-orange text-white",
+    avatarBg: "bg-brand-cyan",
+    textColor: "text-primary",
+    specialty: "Sponsorships & Collaborations",
+    quote: "Connecting campus builders with national developer ecosystems.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.linkedin.com/company/fyiclub"
+    }
+  },
+  {
+    id: "fyi-social-lead",
+    name: "Social Media Lead",
+    initials: "SL",
+    department: "Social Media",
+    displayGroup: "Social Media",
+    position: "Lead",
+    roleTag: "MEDIA LEAD",
+    roleBg: "bg-primary text-white",
+    avatarBg: "bg-brand-yellow",
+    textColor: "text-primary",
+    specialty: "Brand Voice & Dispatches",
+    quote: "Unfiltered dispatches directly from the workbench to the world.",
+    handle: "@fyivitbhopal",
+    socialLinks: {
+      linkedin: "https://www.instagram.com/fyivitbhopal/"
+    }
+  }
+];
