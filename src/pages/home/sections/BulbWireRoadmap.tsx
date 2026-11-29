@@ -378,16 +378,16 @@ export const BulbWireRoadmap: React.FC = () => {
                         <div className="flex items-center justify-between pb-3 border-b border-white/20 text-brand-cyan font-bold">
                           <span className="flex items-center gap-1.5">
                             <span className="w-2.5 h-2.5 rounded-full bg-brand-cyan" />
-                            <span>P2P MESH CONSOLE</span>
+                            <span>FYI CLUB TERMINAL</span>
                           </span>
-                          <span>[TX/RX LIVE]</span>
+                          <span>[BHOPAL • LIVE]</span>
                         </div>
                         <div className="py-4 space-y-2 text-[11px] leading-relaxed">
-                          <div className="text-gray-400">&gt; aether-mesh --discover-blocks</div>
-                          <div className="text-brand-yellow">&gt; [OK] Block 04 &lt;-&gt; Block 07 PEERED</div>
-                          <div className="text-white">&gt; 140,291 packets routed over Wi-Fi shadow</div>
+                          <div className="text-gray-400">&gt; fyi --init chapter vitbhopal</div>
+                          <div className="text-brand-yellow">&gt; [OK] Chapter registered: FYI @ VIT Bhopal</div>
+                          <div className="text-white">&gt; members: 100+ | squads: 6 | projects: 5 live</div>
                           <div className="text-brand-cyan">
-                            &gt; Central server dependencies: 0
+                            &gt; status: IDEAS . INNOVATION . IMPACT
                             <span className="animate-cursor-blink ml-1">_</span>
                           </div>
                         </div>
@@ -411,8 +411,8 @@ export const BulbWireRoadmap: React.FC = () => {
                         className="w-full max-w-md bg-white border-3 border-primary rounded-2xl p-6 brutal-shadow-sm hover:brutal-shadow-orange transition-all cursor-pointer"
                       >
                         <div className="flex items-center justify-between pb-3 border-b-2 border-primary/10 font-mono text-xs font-bold text-brand-muted">
-                          <span>TOOL #03 • PULSEBOTICS TELEMETRY</span>
-                          <span className="text-brand-orange">868 MHz LoRa</span>
+                          <span>TOOL #03 • CAMPUS HQ</span>
+                          <span className="text-brand-orange">VIT BHOPAL</span>
                         </div>
                         <div className="py-6 flex items-center justify-center gap-6">
                           <div className="w-20 h-20 rounded-full border-2 border-dashed border-primary flex items-center justify-center relative animate-spin-slow">
@@ -423,10 +423,10 @@ export const BulbWireRoadmap: React.FC = () => {
                             <div className="absolute left-1 font-mono text-[8px] font-black">W</div>
                           </div>
                           <div className="font-mono text-xs space-y-1">
-                            <div className="font-bold text-primary">LAT: 23.0784° N</div>
-                            <div className="font-bold text-primary">LON: 77.0125° E</div>
+                            <div className="font-bold text-primary">LAT: 23.2001° N</div>
+                            <div className="font-bold text-primary">LON: 77.4126° E</div>
                             <div className="text-[11px] text-brand-orange font-black">
-                              SEHORE MUD TEST PASS
+                              VIT BHOPAL UNIVERSITY
                             </div>
                           </div>
                         </div>

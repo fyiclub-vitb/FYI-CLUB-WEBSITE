@@ -146,6 +146,15 @@ export const Footer: React.FC = () => {
               <span>DISCORD</span>
               <span className="text-[10px] opacity-70">↗</span>
             </a>
+            {/* Contact Email */}
+            <a
+              href="mailto:fyiclub@vitbhopal.ac.in"
+              className="px-2 py-1 bg-white hover:bg-brand-yellow hover:text-primary border border-primary brutal-shadow-sm transition-all uppercase flex items-center gap-1"
+              title="Email FYI Club"
+            >
+              <span>EMAIL US</span>
+              <span className="text-[10px] opacity-70">↗</span>
+            </a>
           </div>
 
           {/* Copyright */}
